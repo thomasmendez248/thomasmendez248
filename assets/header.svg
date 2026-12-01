@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Thomas Alejo Mendez</title>
+  <desc id="d">Analista funcional y desarrollador full stack. Estudiante de Ingeniería en Sistemas en la UTN Córdoba.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="900" height="240" rx="14"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .name { font-size: 40px; font-weight: 700; fill: #f8fafc; letter-spacing: 1px; opacity: 0; animation: rise .9s ease-out .2s forwards; }
+    .role { font-size: 26px; font-weight: 600; fill: url(#accent); opacity: 0; animation: swap 9s ease-in-out infinite; }
+    .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; }
+    .sub  { font-size: 16px; fill: #94a3b8; opacity: 0; animation: rise .9s ease-out .7s forwards; }
+    .bar  { transform-origin: 60px 0; animation: grow 1.2s ease-out .4s both; }
+    .dot  { fill: #38bdf8; opacity: .18; animation: float 7s ease-in-out infinite; }
+    .d2 { animation-delay: -2s; fill: #34d399; } .d3 { animation-delay: -4s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes swap {
+      0% { opacity: 0; transform: translateY(10px); }
+      5%, 30% { opacity: 1; transform: translateY(0); }
+      35%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .name, .sub { animation: none; opacity: 1; }
+      .role { animation: none; opacity: 0; }
+      .r1 { opacity: 1; }
+      .bar, .dot { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <circle class="dot" cx="760" cy="60" r="70"/>
+    <circle class="dot d2" cx="840" cy="180" r="44"/>
+    <circle class="dot d3" cx="690" cy="190" r="26"/>
+    <rect class="bar" x="60" y="52" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+    <text class="name" x="60" y="112">THOMAS ALEJO MENDEZ</text>
+    <text class="role r1" x="60" y="156">Analista Funcional</text>
+    <text class="role r2" x="60" y="156">Full Stack Developer</text>
+    <text class="role r3" x="60" y="156">React · Node · PostgreSQL</text>
+    <text class="sub" x="60" y="196">Ingeniería en Sistemas · UTN Córdoba · Río Segundo, Argentina</text>
+  </g>
+</svg>
