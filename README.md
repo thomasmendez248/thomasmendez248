@@ -6,7 +6,7 @@
 
 ## Sobre mí
 
-Soy analista funcional y desarrollador full stack. Estudio Ingeniería en Sistemas de Información en la UTN Facultad Regional Córdoba (ingresé en 2021) y trabajo como freelance desde entonces.
+Soy analista funcional y desarrollador full stack. Estudio Ingeniería en Sistemas de Información en la UTN Facultad Regional Córdoba (ingresé en 2021) y trabajo como freelance desde 2025.
 
 Con cada cliente relevo los requerimientos, diseño la estructura del sistema y lo desarrollo hasta dejarlo publicado: dominio, hosting y SEO técnico incluidos.
 
